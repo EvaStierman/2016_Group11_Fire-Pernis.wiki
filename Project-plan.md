@@ -3,6 +3,8 @@ Fire in Rotterdam
 Case:
 Somewhere in Rotterdam in the Pernis area a fire started. The Officer of Duty (OD) has to respond to the emergency call en make a plan of action to fight the fire. Because of the chemical plants in the Pernis area there are a lot of factors playing a role. What kind of fire is happening? Are there chemicals that can explode? Does the smoke carry toxic substances? To help to Officer of Duty we want to provide him/her with a tool to process al the information and to make a plan of action.
 
+***
+
 User requirements:
 1. Easy selecting the location of the fire.
 2. Quick overview of closest firestations regarding travel time and the capacity of the firestations.
