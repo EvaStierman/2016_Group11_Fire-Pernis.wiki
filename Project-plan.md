@@ -26,3 +26,4 @@ Data sets needed for this project per user requirement:<br>
 ***
 
 ![](http://home.zonnet.nl/john-r/brand-Shell.jpg)<br>
+![](https://photos.google.com/share/AF1QipPbnN21G7ENj2NUcoK4VEQjGcHb21BTKZdXSob_HF-n-ZQFWGMDFwfgikXYYO3t9g/photo/AF1QipNbCT8x4kqRS2jc5VlOD8HwBd6WsgpzFW-lUxt7?key=dEpfUmJlczJzV3N4cTQ4RmVuSC1pWVJjd0NJeEl3)
