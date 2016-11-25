@@ -1,4 +1,4 @@
-Fire in Rotterdam
+![https://goo.gl/photos/zhS1W7dPoL3PR6dM6](https://goo.gl/photos/zhS1W7dPoL3PR6dM6)Fire in Rotterdam
 
 Case:
 Somewhere in Rotterdam in the Pernis area a fire started. 
