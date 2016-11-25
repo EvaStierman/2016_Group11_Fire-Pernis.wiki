@@ -1,23 +1,23 @@
 Fire in Rotterdam
 
 Case:
-Somewhere in Rotterdam in the Pernis area a fire started. 
-
-In one of the oil refineries in the Pernis area in Rotterdam, a fire started. For the Officer of Duty (OD) it is important that a plan is made to evacuate people and send the emergency services to the right locations. 
+Somewhere in Rotterdam in the Pernis area a fire started. The Officer of Duty (OD) has to respond to the emergency call en make a plan of action to fight the fire. Because of the chemical plants in the Pernis area there are a lot of factors playing a role. What kind of fire is happening? Are there chemicals that can explode? Does the smoke carry toxic substances? To help to Officer of Duty we want to provide him/her with a tool to process al the information and to make a plan of action.
 
 User requirements:
-- Sending firefighters to the right locations
-- Assessment of the vulnerable people/locations in the surroundings
-- Predict where the smoke/toxic gasses are directing to on basis of wind direction measurements
+1. Easy selecting the location of the fire.
+2. Quick overview of closest firestations regarding travel time and the capacity of the firestations.
+3. Automatically distribute the firetrucks over the nearest water resource points.
+4. Assesment of the surrounding considering vulnerable populations (elderly, children, sick people) and dangerous locations.
+5. Assesment of the toxicity of the smoke. Prediction of the direction and speed of the smoke and who are possibly affected.
 
-Data sets needed for this project:
-- Firestations
-- Water access points
-- Locations of vulnerable people (elderly, children, sick people)
-- Wind direction
-- Street map
-- Toxic substances
-- Building information
+Data sets needed for this project per user requirement:
+1. Reports of the fire
+2. Location, capacity and travel time of the surrounding firestations, street map
+3. Water access points, street map
+4. Locations of vulnerable people (elderly, children, sick people), information about the buildings, information about stored substances
+5. Information about stored substances, wind direction, building information
+
 
 ![](http://home.zonnet.nl/john-r/brand-Shell.jpg)
-![](https://goo.gl/photos/zhS1W7dPoL3PR6dM6)
+![](https://goo.gl/photos/dSjh4r5BWFU2VNuNA)
+![](https://goo.gl/photos/gJ9w7H2Ua6ogq5Fa8)
