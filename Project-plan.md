@@ -18,3 +18,4 @@ Data sets needed for this project:
 - Building information
 
 ![](http://home.zonnet.nl/john-r/brand-Shell.jpg)
+![](https://goo.gl/photos/R53EFCrQAdG1EZj39)
