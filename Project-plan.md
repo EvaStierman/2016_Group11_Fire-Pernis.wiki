@@ -26,4 +26,4 @@ Data sets needed for this project per user requirement:<br>
 
 ***
 
-To help the Officier in Duty as much as possible we will try to make the interface very basic. On the left of the screen a big map is displayed with easy to interpret symbols. On the right the plugin interface will be visible. The interface will get a step-wise approach with clear tabs. A quick sketch of our plan can be found following the [LINK](https://goo.gl/photos/KGsYBrkmfNBgHFCm6).
+To help the Officier in Duty as much as possible we will try to make the interface very basic. On the left of the screen a big map is displayed with easy to interpret symbols. On the right the plugin interface will be visible. The interface will get a step-wise approach with clear tabs. A quick sketch of our plan can be found following the [LINK](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/sample_data/20161125_124143.jpg).
