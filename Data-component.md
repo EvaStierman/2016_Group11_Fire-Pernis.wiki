@@ -1,2 +1,2 @@
 Data Component
-![](2016_Group11_Fire-Pernis/dataStructure.JPG)
+![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/dataStructure.JPG)
