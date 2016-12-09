@@ -4,7 +4,7 @@ The call center of the emergency response services is overloaded with calls of p
 
 The Officer in Duty (OD) has to make a plan to fight the fire and do it fast! But how to do it the best way possible with the small amount of information available at the moment? Using the Chemical Fire Response plugin will help the Officer in Duty.
 
-After starting the plugin the plugin, on the right side of the screen a screen is positioned. The rest of the screen is filled with a map of the area and will be refreshed after completing a new step in the plugin. With several steps the plugin helps the Officer in Duty to create a plan of action to fight the fire. Each step is displayed in it's own tab so the Officer in Duty can overview the process. (Screen 0)
+After starting the plugin the plugin, on the right side of the screen a screen is positioned. The rest of the screen is filled with a map of the area and will be refreshed after completing a new step in the plugin. With several steps the plugin helps the Officer in Duty to create a plan of action to fight the fire. Each step is displayed in it's own tab so the Officer in Duty can overview the process. ([Screen 0](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/Screen%200.png))
 
 The first step the Officer in Duty is asked to do is to provide the plugin a location of the fire. This can be done by typing in the adress if this is available. Furthermore the location of the fire can be determined by clicking the location on the map based on the reports received by the call centre. (Screen 1)
 
