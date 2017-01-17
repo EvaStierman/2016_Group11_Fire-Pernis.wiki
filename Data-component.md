@@ -19,22 +19,13 @@ This layer consists of points with the location of hydrants. This layer is meant
 Other layers created from this layer are: 
  * Nearby water points, which is a layer consisting of water points which are nearby. This layer is created by an intersection of the water access points and the water buffer created from the buildings layer. This layer is created to show the closest water access points to the location of the fire. 
 
+* Layer Roads <br>
+
+
 * Layer FireStations <br>
 This layer consists of points with the location of fire stations. This layer is meant to show the fire stations of Rotterdam. Later on, in the third tab of the plugin, the routes are calculated to the location of the fire by using this layer as the origin of the routes. Therefore it is important that this layer has a field with names, and X-, and Y-Coordinates. The names are used in the routes calculation to verify which fire stations are used and thus has to be exactly the same as the names provided in the function calculate routes. 
 
 * Map of Rotterdam (Google Maps Layer)
 
 
-Describe the rationale behind the choice of data for the given scenario.
 
-Describe in specific terms the data component of the SDSS:
-
-type of data used
-input format
-data (structure) requirements
-output format
-functions created for data handling
-other packages and functions used for data handling (if any)
-***
-
-***
