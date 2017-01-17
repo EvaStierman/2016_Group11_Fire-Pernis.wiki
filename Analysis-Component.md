@@ -11,14 +11,7 @@ The next tab shows the other buildings with their risk level in the surrounding,
 The confirm toxics button sends you to the next tab in which the fire stations or Rotterdam are shown. In this tab the option is given to select which fire stations and how many fire trucks should go to the location of the fire. On the bottom of this tab you can see the number of advised trucks to go. This is related to the risk level of a building. When the selected building has a high risk level, level 3 the advised number of trucks is between 8 and 10, when the risk level is medium, the advised number of trucks is between 4 and 7, when the risk level is low, the advised number of trucks is between 1 and 3. This tab is shown in the picture below.
 ![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/tab3.JPG)
 
-When the button Confirm Fire Stations is pressed, you are send to the next and last tab. This tab gives an overview in the same order as the plugin was run. The first box gives an over
+When the button Confirm Fire Stations is pressed, you are send to the next and last tab. This tab gives an overview in the same order as the plugin was run. The first box gives information about the location where the fire is, the second box gives information about the buildings in the surrounding, the last box gives information about the fire trucks going to the event. Also when the Confirm Fire Stations is clicked the shortest routes of the selected fire stations towards the location of the fire are displayed. This is shown in the picture below.
+![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/tab4.JPG)
 
-
-Describe the rationale behind the choice of analysis methods for the given scenario.
-
-Describe in specific terms the analysis component of the SDSS:
-
-analysis workflow from input to output
-spatial analysis algorithms used
-functions created for data analysis
-other packages and functions used for data analysis (if any)
+The officer can switch between the tabs and change for example, the fire location or the choice of the fire trucks which have to go to the event. 
