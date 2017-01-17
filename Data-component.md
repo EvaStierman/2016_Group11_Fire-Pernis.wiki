@@ -1,6 +1,11 @@
 The Chemical Fire plugin uses different data sets as input. Within the city of Rotterdam we have some data layers that are fixed. Other layers and datasets are created throughout the plugin. 
 
 **Input Layers:**
+* Map of Rotterdam (Google Maps Layer)
+* Layer Buildings
+* Layer Roads
+* Layer WaterAccess
+* Layer FireStations
 
 
 Describe the rationale behind the choice of data for the given scenario.
