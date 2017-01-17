@@ -1,11 +1,14 @@
 The Chemical Fire plugin uses different data sets as input. Within the city of Rotterdam we have some data layers that are fixed. Other layers and datasets are created throughout the plugin. 
 
 **Input Layers:**
-* Map of Rotterdam (Google Maps Layer)
-* Layer Buildings
+*** Layer Buildings**
+This layer consists of many polygons all having a risk level, substance, danger, and capacity need. For the plugin it is important to know that this data is made up. The idea of this layer is that it only contains buildings which are dangerous. Buildings without danger are deleted to make the plugin faster so it is not taking too long to load the whole buildings layer of Rotterdam. From this layer the location of the fire is selected. For the information display in the first and last tab of the plugin it is important to have the risk level, danger, substances and capacity needed included in the layer. Furthermore, the risk level is later on used to create a selection of Very Toxic, Medium Toxic or Low Toxic buildings. In this way the layer can be divided into three groups, these three layers are created in tab 2. Another field in this layer is the X-, and Y-Coordinates, later on in tab 3, the routes from the fire stations to the fire location use these coordinates. 
+
+ 
 * Layer Roads
 * Layer WaterAccess
 * Layer FireStations
+* Map of Rotterdam (Google Maps Layer)
 
 
 Describe the rationale behind the choice of data for the given scenario.
