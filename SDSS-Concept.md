@@ -9,3 +9,10 @@ Now the location and the potential hazardous areas are selected the officer rece
 The plugin will now calculate the fastest routes for the different fire trucks to the water access points. All the information will be displayed on the big map to give the officer in the control room all oversight needed.
 
 
+Describe the objective of the SDSS with reference to the chosen scenario. List, describe and illustrate its main features, covering the different components of a SDSS:
+
+User Interaction
+Data
+Analysis
+Visualisation
+Reporting
