@@ -1,5 +1,7 @@
 **Project title: Chemical Fire**<br>
 **Authors: Eva Stierman & Auke Blokland**<br>
+**Requirements: QGIS >2.0**
+
 <br>
 **Scenario:**<br>
 The call center of the emergency response services is overloaded with calls of people reporting a big fire in the Pernis area. People have seen a huge fireball en lots of black smoke. What is going on?
