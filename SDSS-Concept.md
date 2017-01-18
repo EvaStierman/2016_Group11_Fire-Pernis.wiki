@@ -1,3 +1,4 @@
+**Concept:**<br>
 The main part of the plugin screen is filled by a map. The map should give the officer in the control room an oversight of the situation. On the right of the screen there is a panel where the officer can give input. Each step of the process has its own tab. On the lower right corner of each panel will be a confirmation button the proceed to the next step.
 The first step of the plugin in selecting the location of the fire. By clicking on the map the officer can select a location. This location can be confirmed by the button the lower right corner.
 
@@ -6,3 +7,13 @@ The next step holds the surroundings of the fire. The officer will be given an o
 Now the location and the potential hazardous areas are selected the officer receives an overview of the fire stations that are in the Rotterdam area. Furthermore, the capacity of free fire trucks in the fire station is given. Based on the location of the fire, the chemicals in the building and the selected surrounding areas the plugin will give an advise how many fire trucks should be used. 
 
 Once the confirm button is clicked, the plugin will calculate the shortest routes for the different fire trucks to the location of the fire. All the information will be displayed on the big map to give the officer in the control room all oversight needed.
+***
+**Decisions made by the user:**<br>
+There are several decisions which need to be made by the office in the command building. Some examples are:<br>
+* Where is the fire located?
+* What are the dangers in the building?
+* What is stored/located in the surrounding buildings and are there dangerous goods as well?
+* How many fire trucks I need to send to the event?
+* How many fire trucks are there available?
+* Where are these available fire trucks located?
+* What is the shortest route from the location of the fire truck to the location of the fire?
