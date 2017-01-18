@@ -43,4 +43,4 @@ This plugin tries to analyse the level of risk of a fire located in an area wher
 ***
 
 **Reporting:**<br>
-blabal
+During the run of the plugin, the user gets information about the building on fire, the surrounding buildings and the number of trucks going to the event. Also a route is calculated for the fire trucks going to the event. A brief summary of the whole event is given in the last tab of the plugin. In this way we inform the officer in the command tower what has to be done.
