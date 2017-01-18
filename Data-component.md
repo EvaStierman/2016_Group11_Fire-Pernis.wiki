@@ -29,5 +29,7 @@ This layer consists of points with the location of fire stations. This layer is 
 * Map of Rotterdam (Google Maps Layer)
 The background chosen for this project is the google maps layer when you have the "Openlayers plugin" installed. We chose for this background since this background is most up to date. One could even think of new routes or possible buildings to be driven to. Which are not included in a static background map. With the Google maps background you always have the most recent version of the current situation.
 
-
+***
+An overview of the input data is given in the flow chart below. They are connected to eachother in a way to show which layers work together.
+![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/dataStructure.JPG)
 
