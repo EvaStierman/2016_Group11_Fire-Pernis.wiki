@@ -1,3 +1,10 @@
+Somewhere in Rotterdam in the Pernis area a fire started. The Officer of Duty (OD) has to respond to the emergency call en make a plan of action to fight the fire. Because of the chemical plants in the Pernis area there are a lot of factors playing a role. What kind of fire is happening? Are there chemicals that can explode? Does the smoke carry toxic substances? To help to Officer we want to provide him/her with a tool to process al the information and to make a plan of action.
+
+A brief overview of what this tool does:
+1. Easy selecting the location of the fire. 2. Quick overview of closest fire stations regarding the capacity of the fire stations. 3. Automatically distribute the firetrucks to the fire location. 4. Assessment of the surrounding considering other dangerous locations. 
+
+To help the Officier in Duty as much as possible we will try to make the interface very basic. On the left of the screen a big map is displayed with easy to interpret symbols. On the right the plugin interface will be visible. The interface will get a step-wise approach with clear tabs.
+***
 During the use of the plugin several analyses are done in the background.
 
 The first analysis is run based on the location the officer in the control room selects. The officer can select a building in which the fire takes place by clicking on the yellow +-button and clicking a building. The picture below shows the first step.
