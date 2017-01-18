@@ -17,7 +17,9 @@ There are several decisions which need to be made by the office in the command b
 * How many fire trucks are there available?
 * Where are these available fire trucks located?
 * What is the shortest route from the location of the fire truck to the location of the fire?
+
 ***
+
 **Data used in the plugin:**<br>
 * Input layers:
  * Chemical Buildings including information about the coordinates, risk level, substances, dangers and fire trucks needed
