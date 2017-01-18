@@ -26,6 +26,7 @@ In this tab the fire stations with their capacity in the area of Rotterdam are s
 You can select a fire station and the number of trucks by choosing a number in this spin boxes behind the names of the fire stations. Once you have selected the right amount of fire trucks you can click on Confirm Fire Stations, highlighted in blue, to go to the next and last tab as shown below. <br>
 <br>
 **Tab 4:**<br>
-
-
+The last tab gives an overview of what has happened. The button Confirm Fire Stations from the previous tab activated a route calculation from the selected fire stations to the location of the fire. These routes are shown in purple on the map, see picture below. Furthermore, information is given about the location of the fire in information box 1, about the surrounding buildings in information box 2, and information about the number of trucks going to the event in information box 3. In this way we create a clear overview for the office about the fire and the action need to be taken.
+![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/tab4_modified.jpg)
+In this tab there is only one button, Restart highlighted in blue, this is meant to restart the whole scenario and brings you back to the first tab again. You can also see that it is possible to go to a previous tab by choosing the tabs on the side of the plugin highlighted in black.
 
