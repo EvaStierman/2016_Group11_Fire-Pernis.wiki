@@ -15,11 +15,17 @@ It gives an overview of the area with the layers buildings, fire stations, water
 ![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/tab1_modified.jpg)
 Once you have clicked the yellow button with the plus-sign, the select feature tool in QGIS is activated and it is possible to select a building in which the fire is located. Once the building is selected, information about the risk level of the building and the substances with their dangers are given in the information panel. For this case, RiskLevel 3, Substances: Methane, Dangers: Flammable. It also gives an advised number of fire trucks that need to go to the location, in this case, 10. When this is done, the Confirm location button is clicked and we go to the next tab as shown below. <br>
 <br>
-**Tab 2:**
+**Tab 2:**<br>
 This tab gives a zoomed in overview of the fire location in more detail. Other buildings in the surrounding are highlighted in red, yellow, and green to show their risk level. Red, risk level 3, means high risk, yellow, risk level 2, means medium risk level, and green, means risk level 1, which indicates no or low risk level.
 ![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/tab2_modified.jpg)
 In the tab the surrounding buildings with their information are given in the tables in this tab. In this way the firefighters are advised about the dangers in the surrounding buildings and might even change their plans according to save other dangerous buildings first. As you can see there are 4 buttons in this tab, three gray plus-buttons highlighted in black and one confirm toxics button highlighted in blue. The gray buttons can turn on the layers according to their risk level. The confirm toxics button sends you to the next tab again as shown below. <br>
 <br>
-**Tab 3:**
+**Tab 3:**<br>
+In this tab the fire stations with their capacity in the area of Rotterdam are shown, see the picture below. There are 5 fire stations of which the officer can choose. The two text boxes on the bottom of the tab show how many fire trucks there are advised to go to the fire, and how many fire trucks the officer has selected. 
+![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/tab3_modified.jpg)
+You can select a fire station and the number of trucks by choosing a number in this spin boxes behind the names of the fire stations. Once you have selected the right amount of fire trucks you can click on Confirm Fire Stations, highlighted in blue, to go to the next and last tab as shown below. <br>
+<br>
+**Tab 4:**<br>
+
 
 
