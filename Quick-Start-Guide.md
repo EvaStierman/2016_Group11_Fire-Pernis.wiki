@@ -1,8 +1,12 @@
-Download the Chemical Fire zip-folder and unzip it to your plugin directory in QGIS.
+To start and use this plugin several steps need to be taken. They are described below.
 
-Install the plugin, called ChemicalFire
+Technical steps:
+1. Download the Chemical Fire zip-folder and unzip it to your plugin directory in QGIS.
 
-Click the plugin button and have fun!
+2. Install the plugin, called ChemicalFire in your Manage and Install plugins option under the plugin button in QGIS. 
+
+3. Once installed, this logo should appear ![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/logo.JPG). Click the logo and have fun!
+***
 
 
-Provide simple step by step instructions on how to use the plugin. Start with details for loading the scenario, and setting it running. Give an example of one task that demonstrates the plug-in use.
+
