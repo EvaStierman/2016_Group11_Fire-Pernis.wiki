@@ -9,6 +9,6 @@ Technical steps:<br>
 3. Once installed, this logo should appear ![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/logo.JPG). Click the logo and have fun!
 ***
 Once you clicked the button to start the plugin, the scenario is automatically loaded in the Interface. The interface should look like this:
-
-
+![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/tab1_modified.JPG)
+As you can see, there are two buttons, the yellow button to select a location and a button to confirm the location and go to the next tab. 
 
