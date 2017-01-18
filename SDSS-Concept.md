@@ -34,3 +34,13 @@ There are several decisions which need to be made by the office in the command b
  * Low Toxic Buildings including information about the coordinates, risk level, substances, dangers and fire trucks needed in the surrounding low danger level buildings
  * Nearby Water Access Points
  * Routes including distance to travel and time it takes to get from the fire station to the location of the fire
+
+***
+
+**Analysis and Visualisation:**<br>
+This plugin tries to analyse the level of risk of a fire located in an area where there are a lot of factories located working with substances having high, medium, or low risk level. This is done by a plugin which is easy and quick to use. The user gets an overview of the situation in terms of coloring buildings on risk level. The functions that analyse the different components are discussed in detail in the analysing tab of this wiki. 
+
+***
+
+**Reporting:**<br>
+blabal
