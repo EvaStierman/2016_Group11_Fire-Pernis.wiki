@@ -18,7 +18,7 @@ Once you have clicked the yellow button with the plus-sign, the select feature t
 **Tab 2:**
 This tab gives a zoomed in overview of the fire location in more detail. Other buildings in the surrounding are highlighted in red, yellow, and green to show their risk level. Red, risk level 3, means high risk, yellow, risk level 2, means medium risk level, and green, means risk level 1, which indicates no or low risk level.
 ![](https://raw.githubusercontent.com/EvaStierman/2016_Group11_Fire-Pernis/master/Images/tab2_modified.jpg)
-In the tab the surrounding buildings with their information are given in the tables in this tab. In this way the firefighters are advised about the dangers in the surrounding buildings and might even change their plans according to save other dangerous buildings first. As you can see there are 4 buttons in this tab, three gray plus-buttons highlighted in black and one confirm toxics button highlighted in blue. The gray buttons can turn on the layers according to their risk level. The confirm toxics button sends you to the next tab again as shown below.
+In the tab the surrounding buildings with their information are given in the tables in this tab. In this way the firefighters are advised about the dangers in the surrounding buildings and might even change their plans according to save other dangerous buildings first. As you can see there are 4 buttons in this tab, three gray plus-buttons highlighted in black and one confirm toxics button highlighted in blue. The gray buttons can turn on the layers according to their risk level. The confirm toxics button sends you to the next tab again as shown below. <br>
 <br>
 **Tab 3:**
 
