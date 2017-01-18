@@ -19,12 +19,15 @@ Other layers created from this layer are:
  * Nearby water points, which is a layer consisting of water points which are nearby. This layer is created by an intersection of the water access points and the water buffer created from the buildings layer. This layer is created to show the closest water access points to the location of the fire. 
 
 * Layer Roads <br>
+This layer consists of lines marking the roads of the area of interest in this case Rotterdam. This layer is used to calculate the routes from the fire stations to the fire location. This roads layer is used to build a network on. Furthermore, the function in which the routes are calculated also calculates the distance to be driven by the fire trucks and the time it would take. 
+Other layers created from this layer are: 
+ * Routes, which is a layer consisting of lines indicating the to be driven route from the fire station to the fire location. This layer is created using the selected fire stations based on capacity as described below. For the routes layer it is chosen to calculate the shortest route from fire station to fire location. In the function to calculate the routes the names of the selected fire stations which are exactly the same as the names provided in the function are used as origins. 
 
-
-* Layer FireStations <br>
+* Layer Fire Stations <br>
 This layer consists of points with the location of fire stations. This layer is meant to show the fire stations of Rotterdam. Later on, in the third tab of the plugin, the routes are calculated to the location of the fire by using this layer as the origin of the routes. Therefore it is important that this layer has a field with names, and X-, and Y-Coordinates. The names are used in the routes calculation to verify which fire stations are used and thus has to be exactly the same as the names provided in the function calculate routes. 
 
 * Map of Rotterdam (Google Maps Layer)
+The background chosen for this project is the google maps layer when you have the "Openlayers plugin" installed. We chose for this background since this background is most up to date. One could even think of new routes or possible buildings to be driven to. Which are not included in a static background map. With the Google maps background you always have the most recent version of the current situation.
 
 
 
