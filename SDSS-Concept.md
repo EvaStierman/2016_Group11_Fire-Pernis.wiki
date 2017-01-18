@@ -19,12 +19,13 @@ There are several decisions which need to be made by the office in the command b
 * What is the shortest route from the location of the fire truck to the location of the fire?
 ***
 **Data used in the plugin:**<br>
-*Input layers:
+* Input layers:
  * Chemical Buildings including information about the coordinates, risk level, substances, dangers and fire trucks needed
  * Fire Stations including the coordinates and names
  * Roads
- * Water access points
-*Output layers:
+ * Water access points<br>
+<br>
+* Output layers:
  * Fire Location including information about the coordinates, risk level, substances, dangers and fire trucks needed
  * Very Toxic Buildings including information about the coordinates, risk level, substances, dangers and fire trucks needed in the surrounding very dangerous buildings
  * Medium Toxic Buildings including information about the coordinates, risk level, substances, dangers and fire trucks needed in the surrounding medium dangerous buildings
